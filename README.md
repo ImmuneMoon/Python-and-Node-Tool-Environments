@@ -182,13 +182,15 @@ Some people report that Windows turns the Store shortcuts back on after an updat
 
 ## 5. Create a Virtual Environment
 
-1. Open PowerShell (press the **Windows key**, type `powershell`, press **Enter**) and go to your tool's folder:
+1. Open PowerShell (press the **Windows key**, type `powershell`, press **Enter**), make your tool's folder, and go into it:
    ```powershell
+   mkdir C:\Tools\<tool-name> -Force
    cd C:\Tools\<tool-name>
    ```
-   `cd` (change directory) moves this window into that folder, so the next commands work there. Put your tool's folder name in place of `<tool-name>`.
+   Put your tool's folder name in place of `<tool-name>` in both lines.
+   - `mkdir` makes the folder (and `C:\Tools` too, if it doesn't exist yet). `-Force` means it's fine if the folder is already there. It prints a short table with the folder's **Name**.
+   - `cd` (change directory) moves this window into that folder, so the next commands work there.
    - **Went well:** the prompt changes to end in `C:\Tools\<tool-name>>`.
-   - **If you see** `Cannot find path ... because it does not exist`, the folder hasn't been made yet. Section 10, step 1, shows how to create it.
 
    Another way in: open the folder in File Explorer, click in the address bar at the top, type `powershell`, and press **Enter**. A PowerShell window opens already in that folder.
 2. Create a venv called `.venv` inside it:
